@@ -22,6 +22,7 @@
   <img src="https://img.shields.io/badge/JavaScript-black?style=for-the-badge&logo=javascript" />
   <img src="https://img.shields.io/badge/HTML5-black?style=for-the-badge&logo=html5" />
   <img src="https://img.shields.io/badge/CSS3-black?style=for-the-badge&logo=css" />
+  <img src="https://img.shields.io/badge/NumPy-black?style=for-the-badge&logo=numpy" />
 
   <br>
 
